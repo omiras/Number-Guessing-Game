@@ -71,7 +71,8 @@ button {
     box-sizing: border-box;
     text-align: center;
     width: 750px;
-    height: 550px;
+    min-height: 550px;
+    padding-bottom: 20px;
     background-color: #12aab4;
     color: #fff;
     font-size: 25px;

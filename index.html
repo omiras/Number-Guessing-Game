@@ -1,28 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Number Guessing Game</title>
+    <title>Adivina el número</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <h1>Number guessing game</h1>
-    <p>Try and guess a random number between 1 and 100.</p>
-    <p>You have 10 attempts to guess the right number.</p>
+    <h1>Adivina el número</h1>
+    <p>He elegido un número al azar entre 1 y 100.</p>
+    <p>Tienes 10 intentos para acertar.</p>
     <div id="wrapper">
         <form id="guess-form" class="form">
-            <label for="guessField" id="guess">Guess a number</label>
+            <label for="guessField" id="guess">Escribe un número</label>
             <input type="number" id="guessField" class="guessField" min="1" max="100" required>
-            <input type="submit" id="subt" value="Submit guess" class="guessSubmit">
+            <input type="submit" id="subt" value="Comprobar" class="guessSubmit">
             <div class="resultParas">
-                <p>Previous Guesses: <span id="previous-guesses" class="guesses"></span></p>
-                <p>Guesses Remaining: <span id="remaining-guesses" class="lastResult">10</span></p>
+                <p>Números probados: <span id="previous-guesses" class="guesses"></span></p>
+                <p>Intentos restantes: <span id="remaining-guesses" class="lastResult">10</span></p>
                 <p id="message" class="lowOrHi" aria-live="polite"></p>
-                <button type="button" id="restart" hidden>Start New Game</button>
+                <button type="button" id="restart" hidden>Nueva partida</button>
             </div>
         </form>
     </div>

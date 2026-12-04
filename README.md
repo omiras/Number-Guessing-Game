@@ -2,7 +2,7 @@
 
 [Juega a la demo en GitHub Pages](https://omiras.github.io/Number-Guessing-Game/).
 
-Completa `app.js` para crear un juego de adivinanzas. El HTML y el CSS están preparados. La rama `solution` contiene la versión resuelta para la demo.
+Completa `app.js` para crear un juego de adivinanzas. El HTML y el CSS están preparados. En el código inicial ya tienes `numeroAleatorio`, `numerosProbados` e `intentosRestantes`. La rama `solution` contiene la versión resuelta para la demo.
 
 ## Qué debe hacer
 

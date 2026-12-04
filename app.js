@@ -6,17 +6,17 @@ let remainingDisplay = document.querySelector("#remaining-guesses");
 let message = document.querySelector("#message");
 let restartButton = document.querySelector("#restart");
 
-let secretNumber;
-let guesses;
-let remainingAttempts;
+let numeroAleatorio;
+let numerosProbados;
+let intentosRestantes;
 
 function startGame() {
-    secretNumber = Math.floor(Math.random() * 100) + 1;
-    guesses = [];
-    remainingAttempts = 10;
+    numeroAleatorio = Math.floor(Math.random() * 100) + 1;
+    numerosProbados = [];
+    intentosRestantes = 10;
 
     history.textContent = "";
-    remainingDisplay.textContent = remainingAttempts;
+    remainingDisplay.textContent = intentosRestantes;
     message.textContent = "";
     guessField.value = "";
     guessField.disabled = false;
@@ -36,19 +36,19 @@ form.addEventListener("submit", function (event) {
     if (guessField.disabled) return;
 
     let guess = Number(guessField.value);
-    guesses.push(guess);
-    remainingAttempts--;
-    history.textContent = guesses.join(", ");
-    remainingDisplay.textContent = remainingAttempts;
+    numerosProbados.push(guess);
+    intentosRestantes--;
+    history.textContent = numerosProbados.join(", ");
+    remainingDisplay.textContent = intentosRestantes;
     guessField.value = "";
 
-    if (guess === secretNumber) {
+    if (guess === numeroAleatorio) {
         message.textContent = "You guessed correctly!";
         endGame();
-    } else if (remainingAttempts === 0) {
-        message.textContent = `Game over! The number was ${secretNumber}.`;
+    } else if (intentosRestantes === 0) {
+        message.textContent = `Game over! The number was ${numeroAleatorio}.`;
         endGame();
-    } else if (guess < secretNumber) {
+    } else if (guess < numeroAleatorio) {
         message.textContent = "Too low! Try again.";
     } else {
         message.textContent = "Too high! Try again.";

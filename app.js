@@ -43,15 +43,15 @@ form.addEventListener("submit", function (event) {
     guessField.value = "";
 
     if (guess === numeroAleatorio) {
-        message.textContent = "You guessed correctly!";
+        message.textContent = "¡Has acertado!";
         endGame();
     } else if (intentosRestantes === 0) {
-        message.textContent = `Game over! The number was ${numeroAleatorio}.`;
+        message.textContent = `Se acabaron los intentos. El número era ${numeroAleatorio}.`;
         endGame();
     } else if (guess < numeroAleatorio) {
-        message.textContent = "Too low! Try again.";
+        message.textContent = "El número secreto es mayor. ¡Prueba otra vez!";
     } else {
-        message.textContent = "Too high! Try again.";
+        message.textContent = "El número secreto es menor. ¡Prueba otra vez!";
     }
 
     if (!guessField.disabled) guessField.focus();
